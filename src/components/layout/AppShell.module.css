@@ -1,0 +1,23 @@
+.shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.body {
+  display: flex;
+  flex: 1;
+}
+
+.main {
+  flex: 1;
+  padding: var(--space-xl);
+  overflow-y: auto;
+  max-width: 900px;
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: var(--space-md);
+  }
+}

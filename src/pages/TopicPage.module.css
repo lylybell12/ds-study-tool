@@ -1,0 +1,118 @@
+.container {
+  max-width: 700px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.icon {
+  font-size: 2rem;
+}
+
+.info {
+  flex: 1;
+}
+
+.title {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-xs);
+}
+
+.description {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+}
+
+.statsRow {
+  display: flex;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+.stat {
+  text-align: center;
+}
+
+.statValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.statLabel {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.startButton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-xl);
+  background: var(--color-primary);
+  color: var(--color-primary-text);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background var(--transition-fast);
+  text-decoration: none;
+  margin-bottom: var(--space-xl);
+}
+
+.startButton:hover {
+  background: var(--color-primary-hover);
+  color: var(--color-primary-text);
+}
+
+.questionList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.questionItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.questionType {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  background: var(--color-bg-secondary);
+  color: var(--color-text-secondary);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.questionText {
+  flex: 1;
+  font-size: 0.9rem;
+}
+
+.questionStatus {
+  font-size: 0.75rem;
+  color: var(--color-text-tertiary);
+}
+
+.statusNew {
+  color: var(--color-primary);
+}
+
+.statusDue {
+  color: var(--color-warning);
+}
+
+.statusMastered {
+  color: var(--color-success);
+}

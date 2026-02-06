@@ -1,0 +1,124 @@
+.container {
+  perspective: 1000px;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  min-height: 280px;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease;
+}
+
+.cardFlipped {
+  transform: rotateY(180deg);
+}
+
+.face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 2px 12px var(--color-card-shadow);
+}
+
+.front {
+  align-items: center;
+  text-align: center;
+}
+
+.back {
+  transform: rotateY(180deg);
+}
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-tertiary);
+  margin-bottom: var(--space-md);
+}
+
+.content {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+.frontContent {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.hint {
+  margin-top: var(--space-lg);
+  font-size: 0.85rem;
+  color: var(--color-text-tertiary);
+}
+
+.tags {
+  display: flex;
+  gap: var(--space-xs);
+  flex-wrap: wrap;
+  margin-top: var(--space-md);
+}
+
+.tag {
+  font-size: 0.7rem;
+  background: var(--color-bg-secondary);
+  color: var(--color-text-secondary);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+.difficulty {
+  position: absolute;
+  top: var(--space-md);
+  right: var(--space-md);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+.fundamental {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.intermediate {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.interview {
+  background: #fce4ec;
+  color: #c62828;
+}
+
+[data-theme='dark'] .fundamental {
+  background: #1b5e2033;
+  color: #66bb6a;
+}
+
+[data-theme='dark'] .intermediate {
+  background: #e6510033;
+  color: #ffa726;
+}
+
+[data-theme='dark'] .interview {
+  background: #c6282833;
+  color: #ef5350;
+}
